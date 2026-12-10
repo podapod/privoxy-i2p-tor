@@ -1,5 +1,5 @@
-[aguslr/docker-privoxy-i2p-tor][1]
-==========================
+[podapod/privoxy-i2p-tor][1]
+============================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/privoxy-i2p-tor)](https://hub.docker.com/r/aguslr/privoxy-i2p-tor) [![image-size](https://img.shields.io/docker/image-size/aguslr/privoxy-i2p-tor/latest)](https://hub.docker.com/r/aguslr/privoxy-i2p-tor)
 
@@ -76,15 +76,15 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-privoxy-i2p-tor.git
+       git clone https://github.com/podapod/privoxy-i2p-tor.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-privoxy-i2p-tor && docker-compose up --build -d
+       cd privoxy-i2p-tor && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-privoxy-i2p-tor
+[1]: https://github.com/podapod/privoxy-i2p-tor
 [2]: https://www.privoxy.org/
 [3]: https://geti2p.net/
 [4]: https://torproject.org/
